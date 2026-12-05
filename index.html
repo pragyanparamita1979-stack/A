@@ -1,226 +1,29 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f3d8d4" />
-    <meta name="description" content="A little keepsake made with love for Akankshya." />
-    <title>For Akankshya</title>
-    <link rel="stylesheet" href="styles.css?v=8" />
-  </head>
-  <body>
-    <div class="grain" aria-hidden="true"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animated ASCII Portrait</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="An animated portrait drawn with ASCII characters"></canvas>
+  <a class="back-home" href="../index.html">Back to keepsake</a>
 
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hearts" id="hearts" aria-hidden="true"></div>
-        <nav class="nav" aria-label="Main navigation">
-          <a class="monogram" href="#home" aria-label="Home"><span>A<span class="monogram-heart" aria-hidden="true">♥</span>A</span></a>
-          <a class="nav-link" href="#letter">A little love note</a>
-        </nav>
+  <!-- Shown only when no photo is embedded yet -->
+  <div id="welcome" hidden>
+    <h1>Animated ASCII Portrait</h1>
+    <p>Turn any photo into a living, breathing portrait made of characters.<br />
+       Your photo stays on your computer: nothing is uploaded.</p>
+    <label class="button">Choose a photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drop one anywhere on this page</p>
+  </div>
 
-        <div class="hero-content" id="home">
-          <p class="eyebrow"><span></span> A keepsake made just for you <span></span></p>
-          <h1 id="hero-title">Akankshya,<br /><em>my favorite person.</em></h1>
-          <p class="hero-copy">
-            In a world full of ordinary moments,<br />
-            you make everything feel beautifully extraordinary.
-          </p>
-          <a class="scroll-cue" href="#letter" aria-label="Read the love letter">
-            <span>Open my heart</span>
-            <b>↓</b>
-          </a>
-        </div>
+  <div id="toast" hidden></div>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="heart-seal">
-            <svg viewBox="0 0 100 100" role="img">
-              <path d="M50 82 C42 74 16 58 16 35 C16 22 26 14 38 14 C44 14 48 17 50 21 C52 17 56 14 62 14 C74 14 84 22 84 35 C84 58 58 74 50 82Z" />
-            </svg>
-          </div>
-        </div>
-      </section>
-
-      <section class="letter-section" id="letter" aria-labelledby="letter-title">
-        <div class="letter-card">
-          <div class="letter-heading">
-            <p>Dear Akankshya,</p>
-            <span>♡</span>
-          </div>
-
-          <div class="letter-body">
-            <h2 id="letter-title">Every day feels softer<br />because you are in it.</h2>
-            <p>
-              Your smile is my favorite sight, your laughter is my favorite sound,
-              and the thought of you makes even the longest days feel lighter.
-            </p>
-            <p>
-              Thank you for being wonderfully, perfectly you — for every gentle
-              moment, every shared dream, and every memory we have yet to make.
-            </p>
-
-            <div class="letter-signature">
-              <span>Always yours</span>
-              <strong>With all my love</strong>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="love-quotes" aria-labelledby="quotes-title">
-        <p class="section-kicker">Words my heart keeps</p>
-        <h2 id="quotes-title">A few things I would <em>whisper to you.</em></h2>
-
-        <div class="quote-grid">
-          <blockquote>
-            <span>“</span>
-            <p>Meeting you made the world feel less random and every tomorrow feel more beautiful.</p>
-          </blockquote>
-          <blockquote>
-            <span>“</span>
-            <p>You are not just my favorite person; you are my safest place and happiest thought.</p>
-          </blockquote>
-          <blockquote>
-            <span>“</span>
-            <p>In every ordinary moment, loving you somehow makes life feel extraordinary.</p>
-          </blockquote>
-        </div>
-      </section>
-
-      <section class="story" aria-labelledby="story-title">
-        <div class="story-heading reveal">
-          <p class="section-kicker">The beginning of us</p>
-          <h2 id="story-title">The moments that made <em>our story.</em></h2>
-          <p>Some moments are too lovely not to keep close.</p>
-        </div>
-
-        <div class="story-track">
-          <article class="story-moment reveal">
-            <span class="story-marker" aria-hidden="true">01</span>
-            <p class="story-date">March 2025</p>
-            <h3>The first hello</h3>
-            <p>One little hello, and suddenly the days had something beautiful to look forward to.</p>
-          </article>
-          <article class="story-moment reveal">
-            <span class="story-marker" aria-hidden="true">02</span>
-            <p class="story-date">May 2025</p>
-            <h3>The question that changed everything</h3>
-            <p>The evening I asked you to be mine became one of the most precious chapters of my life.</p>
-          </article>
-          <article class="story-moment reveal">
-            <span class="story-marker" aria-hidden="true">03</span>
-            <p class="story-date">Every day since</p>
-            <h3>Still choosing you</h3>
-            <p>The laughs, the little talks, and simply being by your side are the moments I want to keep.</p>
-          </article>
-        </div>
-        <p class="story-signoff">And the best part? We still have so many pages left to write. <span>♡</span></p>
-      </section>
-
-      <section class="reasons" aria-labelledby="reasons-title">
-        <p class="section-kicker">Three little reasons</p>
-        <h2 id="reasons-title">Why you are <em>one of one.</em></h2>
-
-        <div class="reason-grid">
-          <article>
-            <span class="reason-number">01</span>
-            <div class="reason-icon">☼</div>
-            <h3>Your light</h3>
-            <p>You brighten every room and turn the smallest moments into sunshine.</p>
-          </article>
-          <article>
-            <span class="reason-number">02</span>
-            <div class="reason-icon">♡</div>
-            <h3>Your heart</h3>
-            <p>The kindness in you is rare, beautiful, and impossible not to love.</p>
-          </article>
-          <article>
-            <span class="reason-number">03</span>
-            <div class="reason-icon">✦</div>
-            <h3>Your magic</h3>
-            <p>You make my ordinary life feel like a story worth getting lost in.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="finale">
-        <div class="finale-mark">“</div>
-        <p>To my favorite person</p>
-        <h2>in every lifetime.</h2>
-        <details class="letter-reveal" id="babaLetter">
-          <summary class="love-button" id="loveButton" aria-controls="babaMessage">
-            <span>Open your letter from Baba</span>
-            <b aria-hidden="true">♡</b>
-          </summary>
-          <section class="baba-letter-card" id="babaMessage" aria-labelledby="babaLetterTitle">
-            <p class="section-kicker">Just between us</p>
-            <h2 id="babaLetterTitle">My dearest Mama,</h2>
-            <p>
-              I made this little corner of the world for you because a simple
-              “I love you” never feels big enough for everything I want you to
-              know. You are the gentlest part of my days, and the person who
-              makes even ordinary moments feel worth keeping.
-            </p>
-            <p>
-              I still hold close our first hello in March 2025 and that evening
-              in May when I asked you to be mine. Those moments began a story I
-              am so grateful to share with you. But some of my favorite parts
-              are the little things since then: the laughs, the talks, and the
-              comfort of simply having you beside me.
-            </p>
-            <p>
-              I hope you always remember how special you are—not because of
-              what you do for me, but because of who you are. Your kindness,
-              your smile, your strength, and the way you make people feel cared
-              for are all beautiful parts of you. You never have to be perfect
-              or have everything figured out to be endlessly loved.
-            </p>
-            <p>
-              I cannot promise that every day will be easy, but I can promise
-              to keep showing up: to listen, to cheer you on, to make you laugh
-              when I can, and to keep learning how to love you better. I want
-              to be beside you for the big dreams, the quiet days, and all the
-              small happy moments in between.
-            </p>
-            <p>
-              Thank you for being my favorite person, my safe place, and the
-              best part of the future I imagine. If I had to begin again, I
-              would hope every road led me back to you.
-            </p>
-            <p class="baba-letter-signature">
-              With all my love, always,<br />
-              <strong>Baba</strong> <span aria-hidden="true">♡</span>
-            </p>
-          </section>
-        </details>
-      </section>
-
-      <section class="gratitude-note" aria-labelledby="gratitude-title">
-        <span class="gratitude-heart" aria-hidden="true">♡</span>
-        <p class="section-kicker">One last thing</p>
-        <h2 id="gratitude-title">Thank you for being <em>mine.</em></h2>
-        <p class="gratitude-copy">
-          Thank you for every smile, every shared moment, and for bringing so
-          much warmth into my life just by being yourself. I hope you never
-          forget how cherished and special you are. You make my days brighter,
-          my heart happier, and my world more beautiful. I feel so lucky to love
-          you, Mama.
-        </p>
-        <p class="gratitude-signature">
-          Always grateful for you,<br />
-          <strong>Mama</strong> <span aria-hidden="true">♡</span>
-        </p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>Made with love, just for you.</p>
-      <span>Akankshya, you are so loved. ♡</span>
-    </footer>
-
-    <div class="toast" id="toast" role="status" aria-live="polite">Your letter is ready, with all my love ♡</div>
-    <script src="script.js?v=5"></script>
-  </body>
+  <script src="portrait.js"></script>
+  <!-- Your own photo + settings (created by tools/embed-photo.js, never committed) -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
 </html>

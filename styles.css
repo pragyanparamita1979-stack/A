@@ -194,6 +194,41 @@ p {
   transform: translateY(4px);
 }
 
+.ascii-page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0 0 8px;
+  padding: 9px 10px 9px 18px;
+  border: 1px solid var(--rose);
+  border-radius: 40px;
+  color: white;
+  background: var(--rose);
+  font-size: 10px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ascii-page-link b {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--rose);
+  background: white;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.ascii-page-link:hover {
+  background: var(--deep);
+  border-color: var(--deep);
+  transform: translateY(-2px);
+}
+
 .hero-art {
   position: absolute;
   z-index: 1;
@@ -1116,6 +1151,12 @@ p {
 
   .scroll-cue {
     margin-top: 28px;
+  }
+
+  .ascii-page-link {
+    margin: 14px 0 0;
+    font-size: 9px;
+    letter-spacing: 1px;
   }
 
   .letter-section {
