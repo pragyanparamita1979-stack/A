@@ -1,7 +1,7 @@
 // Settings for your portrait. All positions are fractions of the photo:
 // x: 0 = left edge, 1 = right edge   y: 0 = top, 1 = bottom.
 //
-// Easiest way to fill these in: open index.html, choose your photo, press C and click
+// Easiest way to fill these in: open ascii-portrait.html, choose your photo, press C and click
 // your eyes and chin. The page prints the numbers for you to paste here.
 // Press D any time to see these shapes drawn over your photo.
 //
