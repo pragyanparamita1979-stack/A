@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f3d8d4" />
     <meta name="description" content="A little keepsake made with love for Akankshya." />
     <title>For Akankshya</title>
-    <link rel="stylesheet" href="styles.css?v=11" />
+    <link rel="stylesheet" href="styles.css?v=12" />
   </head>
   <body>
     <div class="grain" aria-hidden="true"></div>
@@ -16,7 +16,10 @@
         <div class="hearts" id="hearts" aria-hidden="true"></div>
         <nav class="nav" aria-label="Main navigation">
           <a class="monogram" href="#home" aria-label="Home"><span>A<span class="monogram-heart" aria-hidden="true">♥</span>A</span></a>
-          <a class="nav-link" href="#letter">A little love note</a>
+          <div class="nav-links">
+            <a class="nav-link" href="#flowers">Flowers</a>
+            <a class="nav-link" href="#letter">A little love note</a>
+          </div>
         </nav>
 
         <div class="hero-content" id="home">
@@ -149,6 +152,32 @@
         </div>
       </section>
 
+      <section class="flower-studio" id="flowers" aria-labelledby="flowers-title">
+        <div class="studio-shell reveal">
+          <div class="studio-header">
+            <p class="studio-overline">A little garden, made for you</p>
+            <h2 id="flowers-title">Choose a flower.<br /><em>I'll grow it for you.</em></h2>
+          </div>
+          <div class="flower-generator">
+            <div class="generator-topline">
+              <span class="generator-status"><i aria-hidden="true"></i> LIVE BOTANICAL STUDY</span>
+              <span class="generator-name" id="generatorName">SUNFLOWER · POINT LINES</span>
+            </div>
+            <canvas id="flowerCanvas" role="img" aria-label="A glowing sunflower made from fine points and lines"></canvas>
+            <p class="generator-message" id="generatorMessage" aria-live="polite">A little sunflower, for the light you bring into my life.</p>
+            <div class="flower-picker" role="group" aria-label="Choose a flower">
+              <button class="flower-option" type="button" data-flower="lily" aria-pressed="false"><span class="flower-swatch swatch-lily" aria-hidden="true"></span>Lily</button>
+              <button class="flower-option" type="button" data-flower="rose" aria-pressed="false"><span class="flower-swatch swatch-rose" aria-hidden="true"></span>Rose</button>
+              <button class="flower-option" type="button" data-flower="spider-lily" aria-pressed="false"><span class="flower-swatch swatch-spider" aria-hidden="true"></span>Spider Lily</button>
+              <button class="flower-option is-selected" type="button" data-flower="sunflower" aria-pressed="true"><span class="flower-swatch swatch-sunflower" aria-hidden="true"></span>Sunflower</button>
+              <button class="flower-option" type="button" data-flower="lavender" aria-pressed="false"><span class="flower-swatch swatch-lavender" aria-hidden="true"></span>Lavender</button>
+              <button class="flower-option" type="button" data-flower="hydrangea" aria-pressed="false"><span class="flower-swatch swatch-hydrangea" aria-hidden="true"></span>Hydrangea</button>
+              <button class="flower-option" type="button" data-flower="bouquet" aria-pressed="false"><span class="flower-swatch swatch-bouquet" aria-hidden="true"></span>Mixed Bouquet</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="finale">
         <div class="finale-mark">“</div>
         <p>To my favorite person</p>
@@ -225,6 +254,6 @@
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite">Here is a small letter, with all my love ♡</div>
-    <script src="script.js?v=9"></script>
+    <script src="script.js?v=11"></script>
   </body>
 </html>
