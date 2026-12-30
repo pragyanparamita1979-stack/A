@@ -50,6 +50,127 @@
         </div>
       </section>
 
+      <section class="new-year-countdown" aria-labelledby="countdown-title">
+        <div class="countdown-heading">
+          <p class="section-kicker">The next chapter begins</p>
+          <h2 id="countdown-title">Counting down to <em>2027</em></h2>
+        </div>
+        <div class="countdown-grid" id="countdown" aria-label="Countdown to January 1, 2027">
+          <div class="countdown-unit">
+            <strong id="countdown-days">0</strong>
+            <span>Days</span>
+          </div>
+          <div class="countdown-unit">
+            <strong id="countdown-hours">0</strong>
+            <span>Hours</span>
+          </div>
+          <div class="countdown-unit">
+            <strong id="countdown-minutes">0</strong>
+            <span>Minutes</span>
+          </div>
+          <div class="countdown-unit">
+            <strong id="countdown-seconds">0</strong>
+            <span>Seconds</span>
+          </div>
+        </div>
+        <p class="countdown-message" id="countdown-message">
+          A new year, more memories, and another 365 days to keep choosing you.
+        </p>
+        <details class="new-year-letter" id="new-year-letter" hidden>
+          <summary class="new-year-letter-button" id="new-year-letter-button">
+            <span>Open my special letter for 2027</span>
+            <b aria-hidden="true">♡</b>
+          </summary>
+          <section class="new-year-letter-card" aria-labelledby="new-year-letter-title">
+            <p class="section-kicker">A letter for our first moments of 2027</p>
+            <h2 id="new-year-letter-title">Happy New Year, Akankshya</h2>
+            <p>
+              My dearest Akankshya, happy 2027! As the first moments of this
+              brand-new year arrive, I want to begin by telling you something I
+              hope you never forget: you are the best thing that has ever
+              happened to me. Meeting you brought a kind of happiness into my
+              life that I did not even know I was waiting for. You have made my
+              days brighter, my heart softer, and my hopes for the future feel
+              more beautiful. I feel unbelievably grateful that I get to know
+              you, care for you, laugh with you, and share this chapter of life
+              with you.
+            </p>
+            <p>
+              When I think about us, I keep returning to the beginning: that
+              first hello in March 2025, when neither of us could know all the
+              lovely memories that would follow. Then came that evening in May
+              when I asked you to be mine, a moment I will always hold close.
+              Those dates matter to me not just because they mark the start of
+              our story, but because they remind me how fortunate I am that our
+              paths crossed. Since then, even the simplest things have become
+              treasures: a conversation, a shared laugh, hearing about your
+              day, or just knowing you are there. You have a way of making
+              ordinary moments feel like the ones I will remember most.
+            </p>
+            <p>
+              I am grateful for you exactly as you are, Akankshya. I love your
+              smile, your laughter, your kindness, and the thoughtful way you
+              make people feel seen. I admire the strength you show, including
+              on the days when you might not feel especially strong. I love
+              your little quirks, your hopes, the things that make you light
+              up, and all the details that make you completely and wonderfully
+              yourself. You do not have to be perfect, have every answer, or
+              make every day easy to deserve love. You are already precious to
+              me, simply because you are you.
+            </p>
+            <p>
+              My wish for you in 2027 is that you see yourself with some of the
+              same tenderness that I see you with. I hope the year brings you
+              peaceful mornings, exciting opportunities, proud moments, and
+              plenty of reasons to laugh until your cheeks hurt. I hope you
+              find courage when something feels difficult and patience with
+              yourself while you grow. May your dreams have room to become
+              real, and may the people around you remind you how capable,
+              caring, and remarkable you are. When a day does not go as
+              planned, I hope you remember that one hard moment can never
+              define your worth or take away the good that is still ahead.
+            </p>
+            <p>
+              I cannot predict every turn this new year will take, and I know
+              life will bring both joyful days and challenging ones. What I can
+              promise is to keep showing up with care: to listen when you want
+              to talk, to celebrate your wins, to encourage you as you work
+              toward what matters to you, and to learn from the moments when I
+              could love you better. I want to be someone who brings comfort
+              and honesty into your life, who respects your dreams and your
+              space, and who makes room for both of us to keep growing. I want
+              us to collect new memories, discover little joys, and meet each
+              season as a team.
+            </p>
+            <p>
+              Thank you for trusting me with your time, your thoughts, and the
+              parts of your life you choose to share. Thank you for every
+              message, every smile, every patient moment, and every time your
+              presence made a day feel lighter. I may not always find words big
+              enough for what I feel, but I hope my actions keep showing you
+              how much I value you. I am proud of you, I believe in you, and I
+              will always want good things for you—not only because you are
+              important to me, but because your happiness matters.
+            </p>
+            <p>
+              Akankshya, you are my favorite hello, one of my safest thoughts,
+              and the person who made the future feel exciting in a new way.
+              If I could choose again, knowing all the little moments still to
+              come, I would still hope to find my way to you. I am so thankful
+              to have you in my life, and I never want to treat that gift as
+              something ordinary. Here is to another year of choosing
+              kindness, sharing laughter, cheering each other on, and making
+              memories that are ours. Whatever 2027 brings, I am glad to begin
+              it with you in my heart.
+            </p>
+            <p class="new-year-letter-signature">
+              Happy New Year, my dearest Akankshya.<br />
+              <strong>With all my love, always — Baba ♡</strong>
+            </p>
+          </section>
+        </details>
+      </section>
+
       <section class="letter-section" id="letter" aria-labelledby="letter-title">
         <div class="letter-card">
           <div class="letter-heading">
@@ -254,6 +375,51 @@
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite">Here is a small letter, with all my love ♡</div>
+    <script>
+      const countdown = document.querySelector("#countdown");
+      const countdownDays = document.querySelector("#countdown-days");
+      const countdownHours = document.querySelector("#countdown-hours");
+      const countdownMinutes = document.querySelector("#countdown-minutes");
+      const countdownSeconds = document.querySelector("#countdown-seconds");
+      const countdownMessage = document.querySelector("#countdown-message");
+
+      function updateNewYearCountdown() {
+        if (!countdown) return;
+
+        const target = new Date("2027-01-01T00:00:00");
+        const remaining = target.getTime() - Date.now();
+
+        if (remaining <= 0) {
+          countdownDays.textContent = "0";
+          countdownHours.textContent = "00";
+          countdownMinutes.textContent = "00";
+          countdownSeconds.textContent = "00";
+          countdown.setAttribute("aria-label", "It is 2027");
+          countdownMessage.textContent = "Happy 2027, Mama. Here is to a beautiful new year with you.";
+          const newYearLetter = document.querySelector("#new-year-letter");
+          if (newYearLetter) newYearLetter.hidden = false;
+          return;
+        }
+
+        const totalSeconds = Math.floor(remaining / 1000);
+        const days = Math.floor(totalSeconds / 86400);
+        const hours = Math.floor((totalSeconds % 86400) / 3600);
+        const minutes = Math.floor((totalSeconds % 3600) / 60);
+        const seconds = totalSeconds % 60;
+
+        countdownDays.textContent = String(days);
+        countdownHours.textContent = String(hours).padStart(2, "0");
+        countdownMinutes.textContent = String(minutes).padStart(2, "0");
+        countdownSeconds.textContent = String(seconds).padStart(2, "0");
+        countdown.setAttribute(
+          "aria-label",
+          `${days} days, ${hours} hours, ${minutes} minutes, and ${seconds} seconds until January 1, 2027`
+        );
+      }
+
+      updateNewYearCountdown();
+      window.setInterval(updateNewYearCountdown, 1000);
+    </script>
     <script src="script.js?v=11"></script>
   </body>
 </html>
